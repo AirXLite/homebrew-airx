@@ -6,15 +6,15 @@
 class Airx < Formula
   desc "AirX: blazing-fast TUI coding agent — multi-model, swarm coordination, 30+ tools"
   homepage "https://airxlite.ai"
-  version "0.55.105"
+  version "0.55.106"
   license "MIT"
 
   conflicts_with "jettysoft/aircode/aircode", because: "both install the airx and airxlite commands"
 
   on_macos do
     on_arm do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.105/airx-macos-aarch64.tar.gz"
-      sha256 "b59e429af1c95e528286911b95b48112fd4d78e0b480b82aa367169f82e67e96"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-macos-aarch64.tar.gz"
+      sha256 "7183175554a34925fece8d143f57c32c5497f466a030d6735d80d61944edf64e"
 
       def install
         libexec.install "aircode-macos-aarch64" => "aircode"
@@ -24,8 +24,8 @@ class Airx < Formula
     end
 
     on_intel do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.105/airx-macos-x86_64.tar.gz"
-      sha256 "042b98a1384552095590d894dae5f3f48401f2add6aa74a7fd528d39733e9561"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-macos-x86_64.tar.gz"
+      sha256 "c118a614ecdecbe56fc544c0ee0f4e659d4d1aa72a4484e28c4c541feabadf41"
 
       def install
         libexec.install "aircode-macos-x86_64" => "aircode"
@@ -37,8 +37,8 @@ class Airx < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.105/airx-linux-x86_64.tar.gz"
-      sha256 "deaafbb995aa3c4610637ef0a4d6619555a62850863a3ef3325901602921cf57"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-linux-x86_64.tar.gz"
+      sha256 "cc9a72e5af075dbf11666005a52c21ee1529801377ddb9266d9295bd867d51ef"
 
       def install
         libexec.install "aircode-linux-x86_64", "aircode-linux-x86_64.bin"
