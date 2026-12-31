@@ -4,17 +4,17 @@
 # The commands are airx and airxlite. The program file keeps the name it has
 # in every other kind of install (aircode), inside the formula's own folder.
 class Airx < Formula
-  desc "AirX: blazing-fast TUI coding agent — multi-model, swarm coordination, 30+ tools"
+  desc "AirX CLI is the terminal coding agent from AirXlite."
   homepage "https://airxlite.ai"
-  version "0.55.106"
+  version "0.55.107"
   license "MIT"
 
   conflicts_with "jettysoft/aircode/aircode", because: "both install the airx and airxlite commands"
 
   on_macos do
     on_arm do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-macos-aarch64.tar.gz"
-      sha256 "7183175554a34925fece8d143f57c32c5497f466a030d6735d80d61944edf64e"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.107/airx-macos-aarch64.tar.gz"
+      sha256 "3d8a184b6482d0c88c92ab8deafabeb6b154b7bcb4048d36463dd1633872e14e"
 
       def install
         libexec.install "aircode-macos-aarch64" => "aircode"
@@ -24,8 +24,8 @@ class Airx < Formula
     end
 
     on_intel do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-macos-x86_64.tar.gz"
-      sha256 "c118a614ecdecbe56fc544c0ee0f4e659d4d1aa72a4484e28c4c541feabadf41"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.107/airx-macos-x86_64.tar.gz"
+      sha256 "fcfdd02874fe0a940014f25224e5537d6be4ff043088db1fc88400ca4c88ee95"
 
       def install
         libexec.install "aircode-macos-x86_64" => "aircode"
@@ -37,8 +37,8 @@ class Airx < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/AirXLite/releases/releases/download/v0.55.106/airx-linux-x86_64.tar.gz"
-      sha256 "cc9a72e5af075dbf11666005a52c21ee1529801377ddb9266d9295bd867d51ef"
+      url "https://github.com/AirXLite/releases/releases/download/v0.55.107/airx-linux-x86_64.tar.gz"
+      sha256 "40299a55cf611e0959989f1c0eb44709d27b35d6eef4310ad550357890bfceca"
 
       def install
         libexec.install "aircode-linux-x86_64", "aircode-linux-x86_64.bin"
